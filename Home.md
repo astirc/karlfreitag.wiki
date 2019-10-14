@@ -1,0 +1,1 @@
+#**Karl Freitag** ## Multimedia Artist ##### Karl Freitag holds a B.A. in Art Practices from Portland State University. His work has been featured in independent galleries such as Sugar Cube Gallery, Gallery 101, Littman Gallery, as well as events including OMSI after Dark and Portland Winter Lights Festival. 
